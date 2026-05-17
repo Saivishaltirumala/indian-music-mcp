@@ -1,7 +1,7 @@
 ---
 title: Indian Music Charts MCP Server
 emoji: 🎵
-colorFrom: orange
+colorFrom: yellow
 colorTo: purple
 sdk: docker
 app_port: 7860
